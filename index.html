@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Culur | Luxury Perfumes</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111;color:#f5eee2;font-family:Georgia,serif}
+header{padding:25px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #493b2a}
+.logo{font-size:32px;letter-spacing:8px;color:#d5b477}
+nav a{color:#eee;text-decoration:none;margin-left:25px;font-size:14px}
+.hero{min-height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:50px 20px;background:radial-gradient(ellipse,#493a28,#111 70%)}
+.hero h1{font-size:clamp(55px,10vw,100px);letter-spacing:15px;color:#d5b477}
+.hero p{font-size:18px;margin:25px 0;color:#ddd}
+.btn{display:inline-block;padding:15px 35px;border:1px solid #d5b477;color:#d5b477;text-decoration:none;letter-spacing:2px;margin-top:15px}
+section{padding:85px 8%;text-align:center}
+h2{font-size:36px;color:#d5b477;margin-bottom:20px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;margin-top:40px}
+.product{background:#1d1b18;padding:25px;border:1px solid #453a2b}
+.bottle{height:220px;margin-bottom:20px;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#40382b,#17130e)}
+.bottle span{width:90px;height:145px;border:2px solid #c7a56c;border-radius:12px 12px 22px 22px;background:linear-gradient(110deg,#b49b6b,#55462c);display:flex;align-items:center;justify-content:center;color:#17130e;font-size:12px;letter-spacing:2px}
+.product h3{margin:15px;color:#d5b477}
+.product p{color:#aaa;font-family:Arial,sans-serif;font-size:14px}
+footer{padding:35px;text-align:center;border-top:1px solid #493b2a;color:#aaa}
+@media(max-width:600px){header{flex-direction:column;gap:20px}nav a{margin:0 8px}.hero h1{letter-spacing:7px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CULUR</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#collection">COLLECTION</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>CULUR</h1>
+<p>Discover the essence of luxury.</p>
+<a class="btn" href="#collection">EXPLORE COLLECTION</a>
+</div>
+
+<section id="collection">
+<h2>Our Collection</h2>
+<p>Discover fragrances that make every moment unforgettable.</p>
+<div class="products">
+<div class="product">
+<div class="bottle"><span>CULUR</span></div>
+<h3>Fragrance One</h3>
+<p>A signature waiting to be discovered.</p>
+</div>
+<div class="product">
+<div class="bottle"><span>CULUR</span></div>
+<h3>Fragrance Two</h3>
+<p>Elegance in every drop.</p>
+</div>
+<div class="product">
+<div class="bottle"><span>CULUR</span></div>
+<h3>Fragrance Three</h3>
+<p>Leave a lasting impression.</p>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>About Culur</h2>
+<p>More than a fragrance. A statement of identity, elegance and individuality.</p>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Interested in discovering Culur?</p>
+<a class="btn" href="mailto:YOUR-EMAIL-HERE">GET IN TOUCH</a>
+</section>
+
+<footer>© 2026 CULUR. All rights reserved.</footer>
+</body>
+</html>
